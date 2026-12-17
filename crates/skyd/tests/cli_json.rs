@@ -18,7 +18,11 @@ fn env(name: &str) -> Env {
     ));
     let root = base.join("module");
     fs::create_dir_all(root.join("bin")).unwrap();
-    fs::write(root.join("module.prop"), "id=zram-module\nname=ZRAM Module\n").unwrap();
+    fs::write(
+        root.join("module.prop"),
+        "id=zram-module\nname=ZRAM Module\n",
+    )
+    .unwrap();
     let env = Env {
         data: base.join("data"),
         sysroot: base.join("sys"),
