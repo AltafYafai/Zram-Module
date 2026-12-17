@@ -1,10 +1,6 @@
 //! End-to-end tests that run the real `skyd` binary and assert on its JSON envelopes.
 
-use std::{
-    fs,
-    path::PathBuf,
-    process::Command,
-};
+use std::{fs, path::PathBuf, process::Command};
 
 use serde_json::Value;
 
@@ -22,11 +18,7 @@ fn env(name: &str) -> Env {
     ));
     let root = base.join("module");
     fs::create_dir_all(root.join("bin")).unwrap();
-    fs::write(
-        root.join("module.prop"),
-        "id=zram-module\nname=ZRAM Module\n",
-    )
-    .unwrap();
+    fs::write(root.join("module.prop"), "id=zram-module\nname=ZRAM Module\n").unwrap();
     let env = Env {
         data: base.join("data"),
         sysroot: base.join("sys"),
