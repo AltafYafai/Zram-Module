@@ -1,0 +1,8 @@
+{
+  "title": "Sky Integrity Suite",
+  "icon": "sky-logo.svg",
+  "windowResize": false,
+  "exitConfirm": false,
+  "backHandler": true,
+  "backInterceptor": "native"
+}

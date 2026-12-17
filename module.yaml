@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KernelSU-Modules/tools/main/schemas/module.schema.json
+schemaVersion: 1
+id: zram-module
+name: ZRAM Module
+summary: >-
+  Standalone Android root module for ZRAM disk sizing, compression algorithm
+  selection, swappiness/memory tuning, and opt-in boot profiles.
+description: README.md
+license: MIT
+homepage: https://github.com/AltafYafai/Zram-Module
+support: https://github.com/AltafYafai/Zram-Module/issues
+tags: [system, tools, memory, zram]
+metamodule: false
+
+authors:
+  - name: AltafYafai
+    url: https://github.com/AltafYafai
+
+compatibility:
+  androidMinApi: 26
+  architectures: [arm64-v8a]
+
+release:
+  assetPattern: "zram-module-*.zip"

@@ -1,0 +1,79 @@
+# Build outputs
+/target/
+/ui/node_modules/
+/ui/.vite/
+/webroot/
+/module/webroot/
+/dist/
+/var/
+module/bin/skyd
+module/bin/skyd.exe
+module/bin/tini-arm64
+*.zip
+__pycache__/
+
+# Editor files
+/.idea/
+/.vscode/
+/.vs/
+**/.idea/
+**/.vs/
+*.iml
+*.suo
+*.user
+*.userossc
+*.sln.docstates
+*.tsbuildinfo
+*.orig
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temp files
+*.log
+components/play-integrity/android/.gradle/
+components/play-integrity/android/.kotlin/
+components/play-integrity/android/app/build/
+components/play-integrity/android/app/.cxx/
+components/play-integrity/target/
+module/play-integrity/
+module/zygisk/
+module/licenses/play-integrity/
+module/licenses/play-integrity-source.tar.gz
+*.tmp
+*.temp
+*.pid
+
+components/play-integrity/android/build/
+
+# Documentation copies assembled into the module payload
+/module/README.md
+/module/CHANGELOG.md
+/module/THIRD_PARTY_NOTICES.md
+*.kate-swp
+
+# Device Faker engine payloads
+/module/device-faker/
+/module/licenses/device-faker/
+/module/licenses/language-spoof/
+/components/device-faker/manager/target/
+
+/components/device-faker/engine/target/
+
+# CI artifact download staging
+/artifact/
+
+# Embedded TEESimulator, HMA-OSS, ZygiskNext, and zygisk-detach payloads
+/module/teesimulator/
+/module/hma-oss/
+/module/zygisk-next/
+/module/zygisk-detach/
+/module/sepolicy.rule
+/module/licenses/teesimulator/
+/module/licenses/hma-oss/
+/module/licenses/zygisk-next/
+/module/licenses/zygisk-detach/
