@@ -61,10 +61,10 @@ fn run(env: &Env, args: &[&str]) -> Value {
 #[test]
 fn every_envelope_reports_api_version() {
     let env = env("api");
-    let payload = run(&env, &["zram", "status", "--json"]);
+    let payload = run(&env, &["system", "artifacts", "--json"]);
     assert_eq!(payload["ok"], true);
     assert_eq!(payload["api"], 1);
-    assert_eq!(payload["command"], "zram.status");
+    assert_eq!(payload["command"], "system.artifacts");
 }
 
 #[test]
