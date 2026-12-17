@@ -152,7 +152,7 @@ export function installHost(device: Device = {}): Host {
         child.on("close", (code) => resolve({ errno: code ?? 1, stdout, stderr }))
       }),
     toast: () => undefined,
-    hostModule: () => ({ id: "sky-integrity-suite", dir: module }),
+    hostModule: () => ({ id: "zram-module", dir: module }),
     listPackages: async () => [],
     packagesInfo: async () => [],
     iconUrl: () => null,

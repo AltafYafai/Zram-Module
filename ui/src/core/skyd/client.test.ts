@@ -36,19 +36,17 @@ describe("skyd", () => {
     const commands = fakeBridge(envelope({ data: { ok: 1 } }))
     await skyd(["tricky-store", "keybox", "install", "/sdcard/it's.xml"])
     expect(commands).toEqual([
-      `'/data/adb/modules/sky-integrity-suite/bin/skyctl.sh' 'tricky-store' 'keybox' 'install' '/sdcard/it'\\''s.xml'`,
+      `'/data/adb/modules/zram-module/bin/skyctl.sh' 'tricky-store' 'keybox' 'install' '/sdcard/it'\\''s.xml'`,
     ])
   })
 
-  it("uses the host module directory when opened from Sky Integrity Suite itself", async () => {
+  it("uses the host module directory when opened from ZRAM Module itself", async () => {
     const commands = fakeBridge(envelope({}), () => ({
-      id: "sky-integrity-suite",
-      dir: "/data/adb/modules_update/sky-integrity-suite",
+      id: "zram-module",
+      dir: "/data/adb/modules_update/zram-module",
     }))
     await skyd(["features"])
-    expect(commands[0]).toMatch(
-      /^'\/data\/adb\/modules_update\/sky-integrity-suite\/bin\/skyctl\.sh'/,
-    )
+    expect(commands[0]).toMatch(/^'\/data\/adb\/modules_update\/zram-module\/bin\/skyctl\.sh'/)
   })
 
   it("sends input as JSON through a quoted here-document", async () => {

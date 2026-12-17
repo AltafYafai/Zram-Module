@@ -42,7 +42,7 @@ function state(feature: FeatureDefinition) {
   return hostAvailable ? availability(feature, manifest.data.value) : "available"
 }
 
-const acknowledged = useSessionStorage<string[]>("sky-integrity-suite/acknowledged", [])
+const acknowledged = useSessionStorage<string[]>("zram-module/acknowledged", [])
 const pending = ref<FeatureDefinition | null>(null)
 const confirmOpen = computed({
   get: () => pending.value !== null,

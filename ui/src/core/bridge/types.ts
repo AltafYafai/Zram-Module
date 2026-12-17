@@ -14,7 +14,7 @@ export interface InstalledPackage {
 
 export interface HostModule {
   id: string
-  /** Absolute module directory, e.g. `/data/adb/modules/sky-integrity-suite`. */
+  /** Absolute module directory, e.g. `/data/adb/modules/zram-module`. */
   dir: string
 }
 

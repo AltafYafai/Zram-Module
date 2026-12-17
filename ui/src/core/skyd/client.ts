@@ -4,8 +4,7 @@ import { bridge, heredoc, shellQuote } from "@/core/bridge"
 
 import { SkyError, ENVELOPE_API, parseEnvelope } from "./envelope"
 
-export const MODULE_ID =
-  import.meta.env.MODE === "lite" ? "sky-integrity-suite-lite" : "sky-integrity-suite"
+export const MODULE_ID = "zram-module"
 const DEFAULT_MODULE_DIR = `/data/adb/modules/${MODULE_ID}`
 
 /**

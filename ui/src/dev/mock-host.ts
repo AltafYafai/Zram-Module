@@ -155,7 +155,7 @@ export function installMockHost(): void {
   if (scope.ksu) return
   const params = new URLSearchParams(location.search)
   const latency = Number(params.get("latency") ?? 150)
-  const host = params.get("host") ?? "sky-integrity-suite"
+  const host = params.get("host") ?? "zram-module"
 
   scope.ksu = {
     exec(command: string, _options: string, callback: string) {
