@@ -31,6 +31,7 @@ pub fn http_client() -> Result<Client> {
     builder.build().context("build HTTP client")
 }
 
+#[allow(deprecated)]
 pub fn embedded_rustls_config() -> ClientConfig {
     let mut roots = RootCertStore::empty();
     roots.extend(webpki_roots::TLS_SERVER_ROOTS.iter().cloned());
